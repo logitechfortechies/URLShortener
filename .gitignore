@@ -1,0 +1,10 @@
+# This tells Git to ignore all build folders
+[Bb]in/
+[Oo]bj/
+
+# This ignores user-specific files from Visual Studio
+.vs/
+*.suo
+*.user
+# Ignore Vue.js node_modules
+/client/node_modules/
